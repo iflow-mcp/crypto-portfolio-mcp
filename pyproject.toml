@@ -1,5 +1,5 @@
 [project]
-name = "crypto-portfolio-mcp"
+name = "iflow-mcp_crypto-portfolio-mcp"
 version = "0.1.0"
 description = "An MCP server for tracking and managing cryptocurrency portfolio allocations."
 readme = "README.md"
@@ -9,3 +9,6 @@ dependencies = [
     "matplotlib>=3.10.1",
     "mcp[cli]>=1.6.0",
 ]
+
+[project.scripts]
+crypto-portfolio-mcp = "main:main"
